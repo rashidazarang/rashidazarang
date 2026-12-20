@@ -10,4 +10,4 @@ I’m a senior AI engineer and independent consultant based in Monterrey, Mexico
 
 **University admissions and student support.** I lead engineering on conversational agents for two university brands in Mexico. I’m responsible for how the agents behave, how they connect to admissions workflows and which changes pass the checks for release. I built a testing center where admissions, QA and engineering can inspect the same conversation, tool calls and timing. The public demo uses a simulated student. [Engineering case](https://rashidazarang.com/case-studies/gcp-multi-agent-education) · [Testing center and walkthrough](https://rashidazarang.com/case-studies/agent-testing-center#video)
 
-I’m open to senior engineering roles and consulting engagements. [Discuss a product](https://rashidazarang.com/contact) · [Perfil en español](https://rashidazarang.com/mx/ingeniero-de-ia/mexico)
+I’m open to senior engineering roles and consulting engagements. [Discuss a product](https://rashidazarang.com/contact) · [Perfil en español](https://rashidazarang.com/mx)
